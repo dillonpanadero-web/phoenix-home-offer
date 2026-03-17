@@ -29,7 +29,7 @@ function LandingPage({ onSubmit }) {
       newErrors.phone = 'Enter a valid phone number'
     }
     if (!form.address.trim()) newErrors.address = 'Property address is required'
-    if (!form.best_time) newErrors.best_time = 'Please select a best time to call'
+    if (!form.best_time) newErrors.best_time = 'Please select a best time'
     return newErrors
   }
 
@@ -67,7 +67,7 @@ function LandingPage({ onSubmit }) {
       onSubmit(form)
     } catch (err) {
       console.error('Submission error:', err)
-      setSubmitError('Something went wrong. Please try again or call us directly.')
+      setSubmitError('Something went wrong. Please try again.')
     } finally {
       setLoading(false)
     }
@@ -124,7 +124,7 @@ function LandingPage({ onSubmit }) {
             </div>
 
             <div className="field">
-              <label htmlFor="phone">Phone Number *</label>
+              <label htmlFor="phone">Best number to reach you *</label>
               <input
                 id="phone"
                 name="phone"
@@ -154,7 +154,7 @@ function LandingPage({ onSubmit }) {
             </div>
 
             <div className="field">
-              <label htmlFor="best_time">Best Time to Call *</label>
+              <label htmlFor="best_time">Best time to reach you *</label>
               <select
                 id="best_time"
                 name="best_time"
